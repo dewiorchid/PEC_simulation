@@ -6,9 +6,9 @@
 This repository will host the official source code for our paper: **"Multiphase Particle-Based Simulation of Poro-Elasto-Capillary Effects"**.
 
 <p align="center">
-  <img src="[path/to/your/teaser_image.gif]" alt="Teaser GIF" width="80%">
+  <img src="cracker.gif" alt="Teaser GIF" width="80%">
   <br>
-  <em>(A brief description of the teaser image, e.g., Simulation of a cellulose sponge swelling and softening.)</em>
+  <em>(Fracture behavior of a cracker after softening induced by immersion into coffee.)</em>
 </p>
 
 ## ⚠️ Code Status: Coming Soon
